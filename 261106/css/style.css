@@ -22,7 +22,10 @@ body {
 }
 
 .site-header__logo {
+  width: 150px;
   height: 40px;
+  object-fit: contain;
+  display: block;
 }
 
 .site-header__nav {
